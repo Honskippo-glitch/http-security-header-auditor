@@ -18,7 +18,6 @@ Only audit websites you own or have written permission to assess.
 pip install requests tabulate        # tabulate is optional (fallback table builder included)
 
 python header_audit.py example.org python.org          # audit specific sites
-python header_audit.py --file domains.txt --format both # md + txt reports
 python header_audit.py --demo                           # offline demo, simulated data
 ```
 
