@@ -1,7 +1,7 @@
 # HTTP Security Header Auditor
 
 A small, **passive and read-only** Python tool that inspects the HTTP response headers and TLS certificate of a website, scores its defensive posture out of 100, and writes an educational remediation report for developers.
-
+ 
 ## Ethical scope
 
 | The tool does | The tool never does |
